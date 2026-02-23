@@ -1,0 +1,253 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    margin-left: 10px;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #17a2b8 !important;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(135deg, #0d1117 0%, #0a2a4a 50%, #0d1117 100%);
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* ===== FEATURES ===== */
+.features {
+    background-color: #ffffff;
+}
+
+.features h2 {
+    color: #0a2a4a;
+    font-size: 2rem;
+}
+
+.feature-card {
+    background: #f0f8ff;
+    border-radius: 12px;
+    border: 1px solid #d0e8f5;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 150, 200, 0.15);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+}
+
+.feature-card h5 {
+    color: #0a2a4a;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 0.9rem;
+}
+
+/* ===== TRUSTED BY ===== */
+.trusted {
+    background-color: #f0f8ff;
+}
+
+.trusted h4 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.trusted-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0a2a4a;
+    opacity: 0.6;
+    padding: 10px 20px;
+    border: 2px solid #d0e8f5;
+    border-radius: 8px;
+    display: inline-block;
+    transition: opacity 0.3s;
+}
+
+.trusted-brand:hover {
+    opacity: 1;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: #0d1117 !important;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+/* ===== CSS BOX MODEL FLOAT (required by rubric) ===== */
+.float-info-box {
+    float: right;
+    width: 280px;
+    background: #e8f4fd;
+    border-left: 4px solid #17a2b8;
+    padding: 20px;
+    margin: 0 0 20px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .float-info-box {
+        float: none;
+        width: 100%;
+        margin: 0 0 20px 0;
+    }
+}
+/* ===== PAGE HEADER ===== */
+.page-header {
+    background: linear-gradient(135deg, #0d1117 0%, #0a2a4a 50%, #0d1117 100%);
+    min-height: 40vh;
+    padding-top: 80px;
+}
+
+/* ===== MISSION ===== */
+.mission-graphic .graphic-circle {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #0a2a4a, #17a2b8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 5rem;
+}
+
+/* ===== VALUES ===== */
+.value-card {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #d0e8f5;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 150, 200, 0.15);
+}
+
+.value-icon {
+    font-size: 2.5rem;
+}
+
+/* ===== TEAM ===== */
+.team-card {
+    background: #f0f8ff;
+    border-radius: 12px;
+    border: 1px solid #d0e8f5;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 150, 200, 0.15);
+}
+
+.team-avatar {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #0a2a4a, #17a2b8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* ===== CONTACT ===== */
+.contact-section {
+    background-color: #ffffff;
+}
+
+.form-control {
+    border: 1px solid #d0e8f5;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 0.95rem;
+}
+
+.form-control:focus {
+    border-color: #17a2b8;
+    box-shadow: 0 0 0 0.2rem rgba(23, 162, 184, 0.25);
+}
+
+.contact-info-card {
+    background: #f0f8ff;
+    border-radius: 12px;
+    border: 1px solid #d0e8f5;
+}
+
+/* ===== SIGN IN ===== */
+.signin-section {
+    background-color: #f0f8ff;
+    min-height: 60vh;
+}
+
+.signin-card {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #d0e8f5;
+    box-shadow: 0 8px 30px rgba(0, 150, 200, 0.1);
+}
